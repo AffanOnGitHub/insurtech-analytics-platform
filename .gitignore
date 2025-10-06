@@ -1,0 +1,19 @@
+# Critical - Never commit these
+.env
+*.pem
+*-credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data files
+*.csv
+*.parquet
+*.json
+!data/sample/*.csv
+
+# Terraform
+*.tfstate
+.terraform/
