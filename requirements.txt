@@ -1,0 +1,20 @@
+# Core Data Engineering
+pyspark==4.0.1
+pandas==2.3.3
+numpy==2.3.3
+
+# Azure Storage
+azure-storage-blob==12.26.0
+azure-identity==1.25.1
+
+# Database Connectors
+pymssql==2.3.7
+psycopg2-binary==2.9.10
+
+# Utilities
+python-dotenv==1.1.1
+pyyaml==6.0.3
+faker==37.8.0
+
+# Testing
+pytest==8.4.2
